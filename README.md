@@ -1,6 +1,29 @@
-# 长征（Python + Pygame）
+# 长征 LongMarch_game 
 
+> 一次软件工程课程作业
+> 
 > 目标：构建一个小型 2D 分关卡游戏，代码结构清晰，并体现设计模式。
+
+## 0. 游戏安装
+
+获取该仓库源码：
+```shell
+git clone git@github.com:Lyuzhuxi/LongMarch_game.git
+cd LongMarch_game
+```
+
+创建虚拟环境，安装pygame-ce包：
+```shell
+conda create -n LongMarch3 python==3.10
+conda activate LongMarch3
+pip install pygame-ce
+```
+
+在项目根目录运行：
+
+```bash
+python -m longmarch
+```
 
 ## 1. 游戏概述
 
@@ -10,7 +33,7 @@
 - 收集、时间压力与环境危险机制
 
 ### 1.2 操作方式
-- 移动：`A/D` 或 `←/→`（第1关允许使用`↑/↓`；第3关可以使用F键开火）
+- 移动：`A/D` 或 `←/→`（第1关允许使用`↑/↓`；第3关可以使用`F`键开火）
 - 跳跃：`Space`（平台关卡支持二段跳）
 - 暂停：`ESC`
 - 菜单：方向键选择难度，`Enter` 确认
@@ -54,34 +77,3 @@
   - Normal：0 ~ 10 / 秒
   - Hard：0 ~ 20 / 秒
 
-## 4. 架构 / 设计模式
-- 单例（Singleton）：GameManager
-- 状态机（State）：GameStateMachine（Menu / Playing / Paused / GameOver / Result）
-- 观察者（Observer）：EventBus（HP/Supply/Timer/状态变化通知）
-- 工厂（Factory）：EntityFactory（根据关卡配置生成实体）
-- 策略（Strategy）：DifficultyConfig
-
-## 5. 资源（Assets）
-- 玩家：`longmarch/assets/sprites/Soldier.png`
-- 敌人：`longmarch/assets/sprites/DeathSoldierTilesheet.png`
-- 终点旗帜：`longmarch/assets/sprites/flag.png`
-- 补给：`longmarch/assets/sprites/AK-12.png`
-- 回血食物：`longmarch/assets/sprites/Cherry Marble.png`
-- 第一关背景：`longmarch/assets/backgrounds/level1_daduhe.png`
-- 第二关背景：`longmarch/assets/backgrounds/level2_xueshan.png`
-- 第二关台阶贴图：`longmarch/assets/tiles/sgrass5-1.png`
-
-## 6. 运行游戏
-
-创建虚拟环境，安装pygame-ce包：
-```shell
-conda create -n LongMarch3 python==3.10
-pip install pygame-ce
-conda activate LongMarch3
-```
-
-在项目根目录运行：
-
-```bash
-python -m longmarch
-```
