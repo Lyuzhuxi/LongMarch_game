@@ -1,0 +1,5 @@
+﻿{
+  "Easy": {"enemySpeedMul": 0.8, "coldDamagePerSec": 2, "swampSlowFactor": 0.7, "timeLimit": 45, "pitDamage": 10, "hazardDamagePerSec": 10, "level3KillRequired": 0, "playerMaxHp": 100},
+  "Normal": {"enemySpeedMul": 1.0, "coldDamagePerSec": 4, "swampSlowFactor": 0.6, "timeLimit": 35, "pitDamage": 15, "hazardDamagePerSec": 15, "level3KillRequired": 1, "playerMaxHp": 100},
+  "Hard": {"enemySpeedMul": 1.2, "coldDamagePerSec": 6, "swampSlowFactor": 0.5, "timeLimit": 25, "pitDamage": 20, "hazardDamagePerSec": 20, "level3KillRequired": 2, "playerMaxHp": 100}
+}
