@@ -1,5 +1,7 @@
 # 长征 LongMarch_game 
 
+Read this in other languages: [English](README_EN.md), [中文](README.md)
+
 > 一次软件工程课程作业
 > 
 > 目标：构建一个小型 2D 分关卡游戏，代码结构清晰，并体现设计模式。

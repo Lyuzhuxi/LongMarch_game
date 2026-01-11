@@ -1,5 +1,7 @@
 # Long March (LongMarch_game)
 
+Read this in other languages: [English](README_EN.md), [中文](README.md)
+
 > A software engineering course project.
 >
 > Goal: build a small 2D multi-level game with a clear code structure and demonstrated design patterns.
